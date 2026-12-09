@@ -103,4 +103,30 @@ The analysis included:
 - Transfers and discharges provide useful context for understanding changes in reported care load.
 - Reporting dates are irregular, which limits calendar-based trend interpretation.
 
+  ## 7. Feature Engineering and Forecasting Models
+
+### Feature Engineering
+
+Historical features were created to help forecasting models learn from previously reported values.
+
+The features included:
+
+- Previous reported HHS care-load value.
+- Seven previous reported observations lag.
+- Previous reported transfers.
+- Previous reported discharges.
+- Rolling averages of care load, transfers, and discharges.
+
+Because reporting dates are irregular, lag and rolling features represent reported observations rather than fixed calendar days.
+
+### Forecasting Models
+
+Three forecasting approaches were evaluated:
+
+1. Naive Forecast
+2. Exponential Smoothing
+3. Random Forest Regression
+
+The models were compared to understand whether more complex approaches improved forecasting accuracy over a simple historical baseline.
+
 Po
