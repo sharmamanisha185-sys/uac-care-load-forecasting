@@ -158,4 +158,50 @@ The results demonstrate that a more complex machine-learning model does not nece
 
 The evaluation represents one-step-ahead forecasting on reported observations and should not be interpreted as validated long-term operational forecasting.
 
-Po
+## 9. Interactive Dashboard
+
+An interactive dashboard was developed using Streamlit to present the project's findings.
+
+### Dashboard Features
+
+- Care Load Overview
+- Transfers and Discharges Analysis
+- Forecasting Results
+- Dataset Exploration
+- Date-based filtering
+- Interactive visualizations and data tables
+
+The dashboard provides an accessible interface for exploring historical reported care-load patterns and forecast outputs.
+
+## 10. Technology Stack
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Statsmodels
+- Matplotlib
+- Streamlit
+- Google Colab
+- GitHub
+
+## 11. Project Limitations
+
+- Reporting dates are irregular and do not represent a complete daily series.
+- Forecasts are based on historical reported observations.
+- The evaluation uses a chronological test split and one-step-ahead forecasts.
+- Forecasts should not be interpreted as validated long-term predictions.
+- The dataset does not include facility capacity or placement availability, so actual capacity shortages cannot be determined.
+- Further validation with additional operational data would be required before real-world planning use.
+
+## 12. Conclusion
+
+This project demonstrates an end-to-end data analytics and forecasting workflow using historical UAC program reporting data.
+
+Exploratory analysis, feature engineering, model comparison, and an interactive dashboard were used to investigate reported care-load patterns.
+
+The Naive Forecast performed best among the evaluated models, highlighting the importance of benchmarking machine-learning approaches against simple baselines.
+
+The project provides a foundation for further forecasting research and data-driven planning.
+
+
