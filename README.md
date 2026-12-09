@@ -204,4 +204,21 @@ The Naive Forecast performed best among the evaluated models, highlighting the i
 
 The project provides a foundation for further forecasting research and data-driven planning.
 
+## 13. Project Highlights
+
+- End-to-end healthcare analytics project.
+- Exploratory data analysis using Python.
+- Forecasting model comparison and evaluation.
+- Interactive Streamlit dashboard.
+- Chronological model validation.
+- Data-driven insights for preliminary care-load planning.
+
+## 14. Author
+
+**Manisha Sharma**
+
+Healthcare Analytics | Data Analytics | Predictive Forecasting
+
+GitHub: [sharmamanisha185-sys](https://github.com/sharmamanisha185-sys)
+
 
