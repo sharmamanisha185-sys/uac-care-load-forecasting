@@ -1,2 +1,85 @@
-# uac-care-load-forecasting
-Predictive forecasting of UAC care load and placement demand using Python, machine learning, and Streamlit.
+# Predictive Forecasting of Care Load & Placement Demand
+
+## Project Overview
+This project analyzes historical Unaccompanied Alien Children (UAC) program reporting data to understand care-load trends and explore forecasting approaches that may support preliminary placement and capacity planning.
+
+The project combines data analysis, machine learning model comparison, and an interactive Streamlit dashboard.
+
+## Business Problem
+Organizations responsible for care and placement need to understand fluctuations in reported care load and movement into and out of care. Historical data can help explore trends and estimate near-term reported care-load values for preliminary planning.
+
+## Objectives
+- Analyze historical UAC care-load trends.
+- Explore transfers and discharges.
+- Perform exploratory data analysis.
+- Develop and compare forecasting models.
+- Evaluate model performance using MAE, RMSE, and WAPE.
+- Present insights through an interactive dashboard.
+
+## Dataset
+The dataset contains 720 reported observations from January 12, 2023, to December 21, 2025.
+
+### Variables
+- Date
+- CBP Apprehended and Placed
+- Children in CBP Custody
+- Transferred from CBP to HHS
+- Children in HHS Care
+- HHS Discharged
+
+Reporting dates are irregular. Forecast steps therefore represent reported observations, not necessarily calendar days.
+
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Google Colab
+- Streamlit
+- GitHub
+
+## Forecasting Models
+The following approaches were evaluated:
+- Naive baseline forecast
+- Random Forest
+- Exponential Smoothing
+
+## Model Evaluation
+
+| Model | MAE | RMSE | WAPE |
+|---|---:|---:|---:|
+| Naive Forecast | 10.46 | 14.22 | 0.47% |
+| Random Forest | 56.39 | 72.45 | 2.51% |
+| Exponential Smoothing | 635.26 | 705.84 | 28.25% |
+
+The Naive Forecast performed best on the chronological test dataset. It predicts each reported observation using the previous reported care-load value.
+
+## Interactive Dashboard
+The Streamlit dashboard includes:
+- Care Load Overview
+- Transfers & Discharges
+- Forecasting
+- Dataset Exploration
+- Date filtering
+
+## Project Files
+- `Unified_Mentor_Predictive_Forecasting_of_Care_Load_&_Placement_Demand.ipynb` — analysis and forecasting notebook
+- `app.py` — Streamlit dashboard application
+- `uac_forecast_results (1).csv` — forecast results
+
+## Limitations
+- Reporting intervals are irregular.
+- Forecasts are exploratory and should not be interpreted as validated operational capacity recommendations.
+- The dataset does not include verified facility capacity thresholds.
+- Model performance reflects the available chronological test period.
+
+## Conclusion
+This project demonstrates an end-to-end analytical workflow involving data preparation, exploratory analysis, forecasting model evaluation, and dashboard development.
+
+## Author
+Manisha
+project: Unified Mentor Data Analytics
+**Project:** Unified Mentor Data Analytics
+
+Po
