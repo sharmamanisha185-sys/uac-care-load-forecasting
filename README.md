@@ -129,4 +129,33 @@ Three forecasting approaches were evaluated:
 
 The models were compared to understand whether more complex approaches improved forecasting accuracy over a simple historical baseline.
 
+## 8. Model Evaluation and Results
+
+The forecasting models were evaluated using a chronological 80% training and 20% testing split.
+
+The following evaluation metrics were used:
+
+- MAE (Mean Absolute Error)
+- RMSE (Root Mean Squared Error)
+- WAPE (Weighted Absolute Percentage Error)
+
+### Model Performance Comparison
+
+| Model | MAE | RMSE | WAPE |
+|---|---:|---:|---:|
+| Naive Forecast | 10.46 | 14.22 | 0.47% |
+| Random Forest | 56.39 | 72.45 | 2.51% |
+| Exponential Smoothing | 635.26 | 705.84 | 28.25% |
+
+### Key Findings
+
+- The Naive Forecast achieved the lowest error across the evaluated metrics.
+- Random Forest performed better than Exponential Smoothing but did not outperform the Naive baseline.
+- Exponential Smoothing showed substantially higher forecasting errors on the test dataset.
+- The simple Naive Forecast was the best-performing model for this evaluation.
+
+The results demonstrate that a more complex machine-learning model does not necessarily outperform a simple baseline.
+
+The evaluation represents one-step-ahead forecasting on reported observations and should not be interpreted as validated long-term operational forecasting.
+
 Po
