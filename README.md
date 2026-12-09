@@ -82,4 +82,25 @@ Manisha
 project: Unified Mentor Data Analytics
 **Project:** Unified Mentor Data Analytics
 
+## 6. Exploratory Data Analysis
+
+Exploratory Data Analysis was conducted to understand historical care-load patterns and reported movement between CBP and HHS.
+
+The analysis included:
+
+- Visualizing reported HHS care-load trends over time.
+- Examining transfers from CBP to HHS.
+- Analyzing reported HHS discharges.
+- Comparing transfers and discharges.
+- Exploring changes in reported care-load levels.
+- Reviewing reporting frequency.
+- Identifying fluctuations and changes in reporting patterns.
+
+### Key Observations
+
+- Reported HHS care load varied considerably across the observation period.
+- The dataset includes periods of decline and subsequent increases.
+- Transfers and discharges provide useful context for understanding changes in reported care load.
+- Reporting dates are irregular, which limits calendar-based trend interpretation.
+
 Po
